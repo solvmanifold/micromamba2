@@ -1,0 +1,7 @@
+# auto-downloaded by the script on first run
+input.txt
+# training output
+train.log
+# python
+__pycache__/
+*.pyc
